@@ -1,0 +1,17 @@
+{
+  "model": "gemma3:4b",
+  "base": "http://127.0.0.1:8788",
+  "results": [
+    {
+      "case": 9,
+      "title": "A follow up in the same session",
+      "tool_calls": [],
+      "check_numbers": "PASS",
+      "invented_players": [],
+      "seconds": 21.4,
+      "pass": true,
+      "reasons": [],
+      "final_answer": "I do not have enough information to answer your question."
+    }
+  ]
+}

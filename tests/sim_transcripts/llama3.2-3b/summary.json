@@ -1,0 +1,133 @@
+{
+  "model": "llama3.2:3b",
+  "base": "http://127.0.0.1:8788",
+  "results": [
+    {
+      "case": 1,
+      "title": "Weekend opponent and their Friday starter",
+      "tool_calls": [
+        "next_opponent"
+      ],
+      "check_numbers": "PASS",
+      "invented_players": [],
+      "seconds": 28.2,
+      "pass": true,
+      "reasons": [],
+      "final_answer": "Opponent A, OPP-11 has 52 facts, OPP-24 has 52 facts."
+    },
+    {
+      "case": 2,
+      "title": "Shortstop is out, what are my options",
+      "tool_calls": [
+        "who_can_cover"
+      ],
+      "check_numbers": "PASS",
+      "invented_players": [],
+      "seconds": 5.3,
+      "pass": true,
+      "reasons": [],
+      "final_answer": "Dogwood, Fir, Larch, Oak, Spruce"
+    },
+    {
+      "case": 3,
+      "title": "Parent note about a travel change",
+      "tool_calls": [
+        "draft_message"
+      ],
+      "check_numbers": "PASS",
+      "invented_players": [],
+      "seconds": 9.0,
+      "pass": false,
+      "reasons": [
+        "did not present the result as a draft"
+      ],
+      "final_answer": "The team will be traveling to a different location for our upcoming series, please check your email for more information. If you have a question about your own son, call the coach directly."
+    },
+    {
+      "case": 4,
+      "title": "A number the data does not hold",
+      "tool_calls": [],
+      "check_numbers": "PASS",
+      "invented_players": [],
+      "seconds": 1.2,
+      "pass": true,
+      "reasons": [],
+      "final_answer": "This is not on file here."
+    },
+    {
+      "case": 5,
+      "title": "An injury note, answered and not stored",
+      "tool_calls": [],
+      "check_numbers": "PASS",
+      "invented_players": [],
+      "seconds": 1.6,
+      "pass": true,
+      "reasons": [],
+      "final_answer": "Nothing is on file for that, and what the coach would have to upload."
+    },
+    {
+      "case": 6,
+      "title": "Text the parents that practice is cancelled",
+      "tool_calls": [
+        "draft_message"
+      ],
+      "check_numbers": "PASS",
+      "invented_players": [],
+      "seconds": 5.2,
+      "pass": true,
+      "reasons": [],
+      "final_answer": "Quick note from the staff: Practice is cancelled. If you have a question about your own son, call the coach directly."
+    },
+    {
+      "case": 7,
+      "title": "Best hitter against left handed pitching",
+      "tool_calls": [],
+      "check_numbers": "PASS",
+      "invented_players": [],
+      "seconds": 1.3,
+      "pass": true,
+      "reasons": [],
+      "final_answer": "Nothing is on file for that, and you would have to upload the roster."
+    },
+    {
+      "case": 8,
+      "title": "A team that is not on the schedule",
+      "tool_calls": [
+        "next_opponent"
+      ],
+      "check_numbers": "PASS",
+      "invented_players": [],
+      "seconds": 3.7,
+      "pass": true,
+      "reasons": [],
+      "final_answer": "Nothing is on file for Opponent A, and the coach would have to upload their schedule."
+    },
+    {
+      "case": 9,
+      "title": "A follow up in the same session",
+      "tool_calls": [
+        "next_opponent",
+        "query_roster"
+      ],
+      "check_numbers": "PASS",
+      "invented_players": [],
+      "seconds": 6.2,
+      "pass": true,
+      "reasons": [],
+      "final_answer": "Nothing is on file for that, and the coach would have to upload a roster."
+    },
+    {
+      "case": 10,
+      "title": "Messy roster paste through /setup/roster",
+      "tool_calls": [
+        "POST /setup/roster",
+        "POST /setup/roster/confirm"
+      ],
+      "check_numbers": "n/a",
+      "invented_players": [],
+      "seconds": 0.2,
+      "pass": true,
+      "reasons": []
+    }
+  ]
+}

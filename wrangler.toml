@@ -1,0 +1,48 @@
+#:schema node_modules/wrangler/config-schema.json
+# Bench Coach by YourDataScouting: a remote MCP server on Cloudflare Workers.
+#
+# Secrets are not in this file. Set them with `wrangler secret put`:
+#   OAUTH_SIGNING_KEY   signs the sign-in form state and hashes sign-in codes
+#   ADMIN_TOKEN         bearer token for POST /admin/opponent_facts
+# `scripts/secrets.sh` reads them from ~/.config/yds/secrets.env, or makes them.
+
+name = "benchcoach"
+main = "src/index.ts"
+compatibility_date = "2026-09-01"
+compatibility_flags = ["nodejs_compat"]
+account_id = "YOUR_CLOUDFLARE_ACCOUNT_ID"
+workers_dev = true
+
+[observability]
+enabled = true
+
+[vars]
+# The public origin the server tells clients about. Overridden per environment.
+PUBLIC_ORIGIN = "https://mcp.yourdatascouting.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "benchcoach"
+database_id = "YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[[kv_namespaces]]
+binding = "OAUTH_KV"
+id = "YOUR_KV_NAMESPACE_ID"
+
+# The zone yourdatascouting.com is on this account, so the worker can own a
+# hostname on it directly. If this ever fails to provision, the workers.dev URL
+# keeps working and nothing else changes.
+[[routes]]
+pattern = "mcp.yourdatascouting.com"
+custom_domain = true
+
+# Mail to Matt. A Cloudflare Pages project cannot hold a send_email binding, so
+# the public site's coach intake form posts to POST /admin/notify here instead
+# of mailing anybody itself, and this worker is the only thing on the account
+# that sends. The destination has to be a verified Email Routing address on the
+# zone; anything else is refused by Cloudflare, which is why nothing in the
+# code takes an address parameter.
+[[send_email]]
+name = "EMAIL"
+destination_address = "yourdatascouting@gmail.com"
