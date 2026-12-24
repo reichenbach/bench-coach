@@ -14,7 +14,7 @@ one of the others.
 A working server, built and tested. It is early: so far it has run on a sample
 coach, not a season with a real staff. The roster, schedule
 and opponent data in this repo are synthetic. No real coach, school or player
-appears in it. Built by Matt Reichenbach. MIT license.
+appears in it. Built by YourDataScouting. MIT license.
 
 `docs/coach_issues.md` is a list of what can go wrong for a coach, what was done
 about each one, and what is still open.
@@ -25,7 +25,7 @@ about each one, and what is still open.
 https://mcp.yourdatascouting.com/mcp
 ```
 
-That is the address of the server Matt runs, and it needs an invite code. No key, no token, nothing to install. The connector
+That is the address of the server YourDataScouting runs, and it needs an invite code. No key, no token, nothing to install. The connector
 signs him in through OAuth and the setup pages walk him through the rest.
 
 ## Running it
@@ -181,7 +181,7 @@ an HMAC, so this is the only way one comes back.
 ```
 
 The one mail path on the account. This worker holds the `send_email` binding
-and mails Matt at the verified Email Routing destination; there is no address
+and mails the operator at the verified Email Routing destination; there is no address
 parameter, because Cloudflare refuses anything else anyway. Subject caps at 200
 characters and one line, text at 10 KB of plain text.
 
@@ -195,7 +195,7 @@ so `/admin/stats` answers "did the last one go out" without an inbox.
 
 No email is ever sent to a coach by this server. No verification link, no reset link,
 no SMTP credential, no third party with a copy of a coach's inbox. The only
-mail this worker sends goes to Matt, at one fixed address, saying that
+mail this worker sends goes to the operator, at one fixed address, saying that
 something happened: see `/admin/notify` above. An invite code
 is issued by hand and given to the coach in the conversation that was already
 happening. He types his email and that code, and the server shows him a returning

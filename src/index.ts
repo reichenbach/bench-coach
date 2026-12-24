@@ -12,7 +12,7 @@
  *   /admin    the operator's endpoints: the machine that pushes public-data
  *             facts in, issuing an invite, resetting a coach's returning code,
  *             and one read-only document of everything the server knows about
- *             itself. All behind a bearer token that only Matt has.
+ *             itself. All behind a bearer token that only the operator has.
  *
  * The OAuth provider owns /authorize, /token and /register as far as clients
  * are concerned, and hands everything else, including the authorize screen
@@ -189,7 +189,7 @@ this server disagree about something and that is worth reporting.</p>`,
 
       const signed = await packState<AuthState>(env, { ...packed, coachId: outcome.coach.id });
       if (outcome.newCode) {
-        // A new code means a new account. Tell Matt, out of band of the
+        // A new code means a new account. Tell the operator, out of band of the
         // response, so a coach never waits on a mail server.
         ctx.waitUntil(notifyFirstSignIn(env, outcome.coach));
         return returningCodePage(outcome.newCode, "/authorize/approve", {
@@ -408,7 +408,7 @@ this server disagree about something and that is worth reporting.</p>`,
        * An optional program binds the code to an existing staff, and that is
        * the whole mechanism for adding a second coach to one. Name it either by
        * program_id, which /admin/stats prints, or by coach_email, which is what
-       * Matt actually has in the conversation he is already having. A code with
+       * the operator actually has in the conversation already happening. A code with
        * no program on it behaves exactly as every code did before programs
        * existed: it makes a new program for a new coach.
        */

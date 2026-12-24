@@ -1,5 +1,5 @@
 /**
- * The one place anything in this system sends mail to Matt.
+ * The one place anything in this system sends mail to the operator.
  *
  * Why it lives here and not where the events happen: a Cloudflare Pages
  * project cannot hold a `send_email` binding. The public site's coach intake
@@ -20,8 +20,9 @@ import { writeAudit } from "./db";
 import type { Env } from "./types";
 
 /** The verified Email Routing destination. Mail to anywhere else is refused
- *  by Cloudflare, so there is no address parameter on any of this. */
-export const NOTIFY_TO = "yourdatascouting@gmail.com";
+ *  by Cloudflare, so there is no address parameter on any of this. A placeholder
+ *  here: set your own, and the same one in wrangler.toml. */
+export const NOTIFY_TO = "operator@example.com";
 /** A sender on the zone this worker's domain is on. It receives nothing; a
  *  reply goes to the Reply-To when a caller sets one. */
 export const NOTIFY_FROM = "intake@yourdatascouting.com";
@@ -174,7 +175,7 @@ export async function sendAndAudit(env: Env, notice: Notice): Promise<SendResult
   try {
     await writeAudit(
       env,
-      // A notice is the server talking to Matt, not a coach doing something, so
+      // A notice is the server talking to the operator, not a coach doing something, so
       // the row belongs to nobody: no coach and no program.
       null,
       null,

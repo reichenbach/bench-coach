@@ -576,7 +576,7 @@ function normalizeSite(raw: string | null): string | null {
  *
  * A high school staff that charts an opponent from the stands has numbers
  * nobody else has, and until now the only way a number reached this server was
- * a push Matt ran by hand. This reads that file.
+ * a push the operator ran by hand. This reads that file.
  *
  * Two columns are missing from it on purpose. There is no fact_id column,
  * because the server assigns the id, and no source column, because the server

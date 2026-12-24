@@ -130,13 +130,13 @@ export interface NewCoach {
  * live invite. The sign-in code is returned once and only once: what is kept
  * is its hash, so a lost code cannot be looked up, only replaced.
  *
- * The invite decides which program the new coach lands on. A code Matt bound to
- * an existing program joins that program, and the coach walks into a staff that
+ * The invite decides which program the new coach lands on. A code the operator
+ * bound to an existing program joins that program, and the coach walks into a staff that
  * already has a roster, a schedule and a philosophy on file. A code bound to
  * nothing makes a new program from the label he types, which is exactly what
  * every invite did before programs existed. That is how a second coach gets on
- * a staff: Matt issues him a bound code, the same way he issues every other
- * code. There is no self-serve "invite your colleague" anywhere in this server.
+ * a staff: the operator issues him a bound code, the same way every other
+ * code is issued. There is no self-serve "invite your colleague" anywhere in this server.
  */
 export async function redeemInvite(
   env: Env,

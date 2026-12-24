@@ -8,14 +8,14 @@
  * of a coach's address. That is deliberate. It costs nothing to run, it cannot
  * leak an inbox, and it means the whole account system is two short tables.
  *
- * What it costs: Matt issues an invite code out of band, in the conversation he
- * was already having with that coach. On first sign-in the coach types his
+ * What it costs: the operator issues an invite code out of band, in the
+ * conversation already happening with that coach. On first sign-in the coach types his
  * email and that invite code, and the server shows him a returning code once,
  * on screen. That returning code is what he uses from then on. It is stored as
- * an HMAC, so nobody, including Matt, can look it up later. A coach who loses
- * it does not get it mailed to him; he asks Matt, who issues a new invite or
+ * an HMAC, so nobody, including the operator, can look it up later. A coach
+ * who loses it does not get it mailed to him; he asks the operator, who issues a new invite or
  * resets the code from the admin endpoint, and the coach writes the new one
- * down. For a small number of coaches Matt knows, that is a
+ * down. For a small number of coaches the operator knows, that is a
  * text message. At a few hundred it would not be, and that is the point at
  * which this design gets replaced rather than stretched.
  *

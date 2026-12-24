@@ -1,5 +1,5 @@
 /**
- * The admin read: everything Matt needs to know about the running server in
+ * The admin read: everything the operator needs to know about the running server in
  * one document.
  *
  * This is the usual query set, run in one request instead of
