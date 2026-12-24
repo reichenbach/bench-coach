@@ -37,12 +37,13 @@ id = "YOUR_KV_NAMESPACE_ID"
 pattern = "mcp.yourdatascouting.com"
 custom_domain = true
 
-# Mail to Matt. A Cloudflare Pages project cannot hold a send_email binding, so
+# Mail to the operator. A Cloudflare Pages project cannot hold a send_email binding, so
 # the public site's coach intake form posts to POST /admin/notify here instead
 # of mailing anybody itself, and this worker is the only thing on the account
 # that sends. The destination has to be a verified Email Routing address on the
 # zone; anything else is refused by Cloudflare, which is why nothing in the
-# code takes an address parameter.
+# code takes an address parameter. A placeholder here: set your own, and the same
+# one as NOTIFY_TO in src/notify.ts.
 [[send_email]]
 name = "EMAIL"
-destination_address = "yourdatascouting@gmail.com"
+destination_address = "operator@example.com"

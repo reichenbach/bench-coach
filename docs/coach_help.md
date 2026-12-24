@@ -10,7 +10,7 @@ Bench Coach is a small assistant that reads your program's own files and answers
 
 You need three things.
 
-1. An email address and an invite code from YourDataScouting. Codes are handed out by hand. If you do not have one, email yourdatascouting@gmail.com and ask.
+1. An email address and an invite code from YourDataScouting. Codes are handed out by hand. If you do not have one, ask through the form at https://yourdatascouting.com/#get-started.
 2. A paid assistant account that supports custom connectors. Bench Coach is not an app you download. It plugs into the assistant you already pay for.
 3. Your roster and schedule as CSV files, and a few paragraphs about how you talk to players and parents.
 
@@ -44,7 +44,7 @@ There is no email step anywhere in Bench Coach. Nothing is ever sent to your add
 
 **The first time you sign in**, on the setup page or when the connector asks, you type your email and the invite code you were given. The server then shows you a **returning code** on the screen, once. Write it down. From then on that is the code you type, in both places.
 
-The returning code is stored scrambled. Nobody can look it up for you later, including Matt. If you lose it, ask for a new one and you will be issued a fresh code to write down. Nothing else is lost when that happens; your files stay exactly where they are.
+The returning code is stored scrambled. Nobody can look it up for you later, including us. If you lose it, ask for a new one and you will be issued a fresh code to write down. Nothing else is lost when that happens; your files stay exactly where they are.
 
 Codes are not case sensitive, and dashes and spaces are ignored, so `abcd efgh jklm` and `ABCD-EFGH-JKLM` are the same code. There is no letter O, letter I, letter L, digit zero or digit one in a code at all, so you never have to guess which one you are looking at.
 
@@ -286,7 +286,7 @@ Whether it trains a model: your files are not used to train anything by us. What
 
 Removing the connector in your assistant app unhooks the assistant. It does not delete anything on our side.
 
-How to delete it: go to https://mcp.yourdatascouting.com/setup, sign in, press Delete my data, and type DELETE in the box. If you are the only coach on your program it removes your roster, your schedule, your philosophy, your drafts, the tool log and the account itself, immediately, and it is not recoverable. If another coach on your staff is on the same program, the roster and the schedule are his too, so those stay and what goes is your sign in, your drafts and your log. The page tells you which of those two you are about to do before you type anything. Any connector you set up stops working at that moment. You can also ask Bench Coach in a chat to delete your data; it will ask you to confirm in your own words first and then do exactly the same thing. If you would rather a person did it, email yourdatascouting@gmail.com and say delete my program, and it will be done the same day.
+How to delete it: go to https://mcp.yourdatascouting.com/setup, sign in, press Delete my data, and type DELETE in the box. If you are the only coach on your program it removes your roster, your schedule, your philosophy, your drafts, the tool log and the account itself, immediately, and it is not recoverable. If another coach on your staff is on the same program, the roster and the schedule are his too, so those stay and what goes is your sign in, your drafts and your log. The page tells you which of those two you are about to do before you type anything. Any connector you set up stops working at that moment. You can also ask Bench Coach in a chat to delete your data; it will ask you to confirm in your own words first and then do exactly the same thing. If you would rather a person did it, use the form at https://yourdatascouting.com/#get-started and say delete my program, and it will be done the same day.
 
 ## Questions, answered
 
@@ -366,7 +366,7 @@ That should be very hard to do and we want to hear about it. Ask it to check the
 Because that is the design. It answers from your files or it says it cannot. A confident wrong answer about your own roster would be worse than useless in a dugout.
 
 **22. Is this AI, or is it you?**
-The assistant part is a model, and it is the one you are already paying for. The numbers are not: they are computed in code from your files and from public data, and there is a check built into the server that catches a number that did not come from a lookup. The setup, the invites and the answering of this kind of question is Matt, a person, by email.
+The assistant part is a model, and it is the one you are already paying for. The numbers are not: they are computed in code from your files and from public data, and there is a check built into the server that catches a number that did not come from a lookup. The setup, the invites and the answering of this kind of question is a person at YourDataScouting.
 
 **23. What happens at the end of the season?**
 Upload a new roster and a new schedule and they replace the old ones straight across. Nothing carries over that you did not upload, and there is no archive holding last year's team. If you upload a new roster and leave last season's schedule, it will answer schedule questions off the old one and be right, because that is what you gave it. Do both files at once. If you want to start completely clean, delete everything first, then upload.
@@ -375,12 +375,12 @@ Upload a new roster and a new schedule and they replace the old ones straight ac
 It answers you, and it does not write the wording down. A draft that touches health, illness or eligibility is handed to you in the chat and is deliberately not put in your review queue, and the log line for that call says nothing was stored. The rule looks for the words a coach actually types, not just the clinical ones, so tweaked his hamstring, sore arm, we shut him down and in concussion protocol all fire it, and so do the eligibility and grades words. The one place that rule does not reach is a box you type into yourself: the philosophy box and the Notes column of your roster are storage, so keep health and eligibility out of those.
 
 **25. Is my program's information visible to anyone else?**
-No. Every query is bound to your account, and there is no tool that reaches across to another program. The opponent scouting facts are the one thing shared between programs, and those are public data about other teams, not anything you uploaded. Matt can see that your account exists and can look at a broken upload if you ask him to; he does not read your philosophy document for entertainment.
+No. Every query is bound to your account, and there is no tool that reaches across to another program. The opponent scouting facts are the one thing shared between programs, and those are public data about other teams, not anything you uploaded. The person who runs the server can see that your account exists and can look at a broken upload if you ask; nobody reads your philosophy document for entertainment.
 
 ## If it is down, or slow
 
-Ask again in a minute. If it stays down, email yourdatascouting@gmail.com and say Bench Coach is down and what you saw. Nothing you uploaded is lost when the server has a bad day, and you should not re-upload anything.
+Ask again in a minute. If it stays down, use the form at https://yourdatascouting.com/#get-started and say Bench Coach is down and what you saw. Nothing you uploaded is lost when the server has a bad day, and you should not re-upload anything.
 
 ## If you get stuck
 
-Email yourdatascouting@gmail.com. Tell us which app you were in, which plan you are on, whether you were on a phone or a computer, and what it said on the screen. A screenshot answers most of that at once.
+Use the form at https://yourdatascouting.com/#get-started. Tell us which app you were in, which plan you are on, whether you were on a phone or a computer, and what it said on the screen. If you have a screenshot, say so and we will ask for it.

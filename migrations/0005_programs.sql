@@ -228,6 +228,6 @@ CREATE INDEX IF NOT EXISTS audit_program ON audit (program_id, ts);
 -- null is the behavior that already exists: redeeming an unbound code creates
 -- a new program for a new coach, exactly as it does today. A bound code joins
 -- the program it names, and that is how a second coach gets onto a staff.
--- There is no self-serve invite anywhere in this server; Matt issues the code.
+-- There is no self-serve invite anywhere in this server; the operator issues the code.
 
 ALTER TABLE invites ADD COLUMN program_id TEXT;
